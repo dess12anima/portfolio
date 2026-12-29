@@ -10,6 +10,11 @@ const DATA = {
 
   /* ---------- NEW : mets ici tes projets les plus récents ---------- */
   new: [
+     {
+      title: "Carte de prestations",
+      text: "Réalisation d'une carte de prestations pour la mini-SAÉ de trois jours : création d'une entreprise de cours de cuisine, réalisée seule avec l'application Affinity.",
+      media: [{ t: 'img', src: 'carte prestation.pdf', alt: 'Carte de prestations' }]
+    },
     {
            title: "Chart graphique Abela",
       text: "Chart graphique de la marque fictive Abela : logo, couleurs, typographies et déclinaisons de l'identité visuelle.",
