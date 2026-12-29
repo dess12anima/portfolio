@@ -13,12 +13,12 @@ const DATA = {
      {
       title: "Affiche DEA – Salon du 1er décembre",
       text: "Réalisation d'une affiche pour DEA, qui propose des formations au Puy-en-Velay, avec toutes les brochures de formation, pour le salon du 1er décembre. Réalisée seule avec l'application Affinity.",
-      media: [{ t: 'img', src: 'Affiche DEA.pdf', alt: 'Affiche DEA – Salon du 1er décembre' }]
+      media: [{ t: 'img', src: 'Affiche DEA.png', alt: 'Affiche DEA – Salon du 1er décembre' }]
     },
      {
       title: "Carte de prestations",
       text: "Réalisation d'une carte de prestations pour la mini-SAÉ de trois jours : création d'une entreprise de cours de cuisine, réalisée seule avec l'application Affinity.",
-      media: [{ t: 'img', src: 'carte prestation.pdf', alt: 'Carte de prestations' }]
+      media: [{ t: 'img', src: 'carte prestation.png', alt: 'Carte de prestations' }]
     },
     {
            title: "Chart graphique Abela",
